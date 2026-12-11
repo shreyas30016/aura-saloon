@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#120F13" />
+    <meta name="color-scheme" content="light dark" />
+
+    <title>Aura Unisex Salon & Studio | Hair, Skin, Grooming & Bridal in Kankavli</title>
+    <meta
+      name="description"
+      content="Walk in tired. Walk out sorted. Aura Unisex Salon & Studio in Kankavli, Maharashtra — precision haircuts, keratin gloss, balayage, skin facials, men's grooming, and bridal makeup. Book online in 60 seconds."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Aura Unisex Salon & Studio — Kankavli, Maharashtra" />
+    <meta
+      property="og:description"
+      content="Rated 4.8★ by 500+ clients in Kankavli. Book hair, skin, grooming, makeup & bridal appointments online."
+    />
+    <meta property="og:image" content="/images/hero-main.webp" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aura Unisex Salon & Studio — Kankavli" />
+    <meta name="twitter:description" content="Walk in tired. Walk out sorted. Book your appointment at Aura Unisex Salon & Studio, Kankavli." />
+    <meta name="twitter:image" content="/images/hero-main.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Syne (800) & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- LocalBusiness Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Aura Unisex Salon & Studio",
+        "image": "/images/hero-main.webp",
+        "telephone": ["+91-98234-56102", "+91-94225-81409"],
+        "priceRange": "₹₹",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Shop 4 & 5, Ground Floor, Konkan Arcade, Near ST Stand, Mumbai-Goa Highway",
+          "addressLocality": "Kankavli",
+          "addressRegion": "Maharashtra",
+          "postalCode": "416602",
+          "addressCountry": "IN"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "518"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <script>
+      if (localStorage.getItem('aura_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
