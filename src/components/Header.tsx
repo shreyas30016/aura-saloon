@@ -62,10 +62,10 @@ export function Header({ dark, onToggleTheme }: HeaderProps) {
       </a>
 
       <header
-        className={`sticky top-0 z-40 transition-colors duration-200 ${
+        className={`fixed inset-x-0 top-0 z-40 transition-shadow duration-200 ${
           scrolled
-            ? 'border-b border-[var(--border)] bg-[var(--bg)]/82 backdrop-blur-xl'
-            : 'bg-[var(--bg)]/70 backdrop-blur-md'
+            ? 'border-b border-[var(--border)] bg-white/95 shadow-xs backdrop-blur-md dark:bg-[#120F13]/95'
+            : 'border-b border-transparent bg-white/92 backdrop-blur-md dark:bg-[#120F13]/92'
         }`}
         style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}
       >
@@ -129,6 +129,13 @@ export function Header({ dark, onToggleTheme }: HeaderProps) {
           </div>
         </div>
       </header>
+
+      {/* Fixed header height spacer */}
+      <div
+        aria-hidden="true"
+        className="h-16 sm:h-20"
+        style={{ marginTop: 'env(safe-area-inset-top, 0px)' }}
+      />
 
       {/* Mobile Drawer */}
       <AnimatePresence>
