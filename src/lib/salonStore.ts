@@ -336,6 +336,11 @@ export function setDemoAdminSession(loggedIn: boolean): void {
   }
 }
 
+export function buildWhatsAppEnquiryUrl(message?: string): string {
+  const text = message || SALON_CONFIG.contact.whatsappDefaultMessage
+  return `https://wa.me/${SALON_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(text)}`
+}
+
 export function buildWhatsAppBookingUrl(params: {
   serviceName: string
   date: string

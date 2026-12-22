@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Menu, Moon, Sun, X, MessageCircle } from 'lucide-react'
 import { SALON_CONFIG } from '../config'
+import { buildWhatsAppEnquiryUrl } from '../lib/salonStore'
 
 const NAV_LINKS = [
   { label: 'Services', href: '#services' },
@@ -197,7 +198,7 @@ export function Header({ dark, onToggleTheme }: HeaderProps) {
                   Book now
                 </Link>
                 <a
-                  href={`https://wa.me/${SALON_CONFIG.contact.whatsappNumber}`}
+                  href={buildWhatsAppEnquiryUrl()}
                   target="_blank"
                   rel="noreferrer"
                   className="btn-press flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 text-base font-semibold text-[#0C0A0C]"
@@ -213,9 +214,7 @@ export function Header({ dark, onToggleTheme }: HeaderProps) {
 
       {/* Mobile Floating WhatsApp Button */}
       <a
-        href={`https://wa.me/${SALON_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(
-          `Hi ${SALON_CONFIG.shortName}! I'd like to enquire about an appointment.`
-        )}`}
+        href={buildWhatsAppEnquiryUrl()}
         target="_blank"
         rel="noreferrer"
         aria-label="Message Aura Unisex Salon on WhatsApp"

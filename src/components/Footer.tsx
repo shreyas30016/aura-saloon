@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Clock, MapPin, Phone, MessageCircle, Lock } from 'lucide-react'
 import { SALON_CONFIG } from '../config'
+import { buildWhatsAppEnquiryUrl } from '../lib/salonStore'
 
 const CURRENT_YEAR = new Date().getFullYear()
 
@@ -110,7 +111,7 @@ export function Footer() {
               </li>
               <li className="pt-1">
                 <a
-                  href={`https://wa.me/${SALON_CONFIG.contact.whatsappNumber}`}
+                  href={buildWhatsAppEnquiryUrl()}
                   target="_blank"
                   rel="noreferrer"
                   className="btn-press inline-flex h-11 items-center gap-2 rounded-full bg-[#25D366] px-5 text-sm font-bold text-[#0C0A0C]"

@@ -121,8 +121,11 @@ export const SALON_CONFIG = {
   contact: {
     phonePrimary: '+91 98234 56102',
     phoneSecondary: '+91 94225 81409',
-    whatsappNumber: '919823456102',
-    whatsappDisplay: '+91 98234 56102',
+    // Route demo WhatsApp inquiries to EditoLabs (+91 87885 72235) so pre-filled messages appear live during demos
+    whatsappNumber: '918788572235',
+    whatsappDisplay: '+91 87885 72235',
+    whatsappDefaultMessage:
+      'Hi Aura Unisex Salon & Studio! I’d like to enquire about an appointment.',
     email: 'hello@aurakankavli.in',
     addressLine1: 'Shop 4 & 5, Ground Floor, Konkan Arcade',
     addressLine2: 'Near ST Stand, Mumbai–Goa Highway, Kankavli, Maharashtra 416602',

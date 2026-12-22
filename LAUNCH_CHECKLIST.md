@@ -17,7 +17,7 @@ Every business setting lives in `src/config.ts`. Review and update each field:
 - [ ] **Phone Numbers (`contact.phonePrimary`, `contact.phoneSecondary`)**
   - Replace demo placeholders `+91 98234 56102` (Front Desk) and `+91 94225 81409` (Bridal Desk) with the salon's real phone numbers. Also update `index.html` JSON-LD `telephone`.
 - [ ] **WhatsApp Number (`contact.whatsappNumber`, `contact.whatsappDisplay`)**
-  - Set `whatsappNumber` in international format without `+` or spaces (e.g., `91XXXXXXXXXX`) so `/book` and floating WhatsApp links route to the salon's real WhatsApp Business line.
+  - Currently routed to EditoLabs demo WhatsApp (`918788572235` / `+91 87885 72235`) so pre-filled demo inquiries work live. Replace `whatsappNumber` in international format without `+` or spaces (e.g., `91XXXXXXXXXX`) with the salon's real WhatsApp Business line before launch.
 - [ ] **Email, Address & Google Maps Link (`contact.email`, `contact.addressLine1`, `contact.addressLine2`, `contact.mapUrl`)**
   - Replace with exact shop number, building/landmark, pin code in Kankavli, and exact Google Maps share/place URL. Also update `index.html` `PostalAddress` schema.
 - [ ] **Instagram (`contact.instagramHandle`, `contact.instagramUrl`)**
