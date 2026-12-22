@@ -15,9 +15,9 @@ Every business setting lives in `src/config.ts`. Review and update each field:
 - [ ] **Colors (`colors.light`, `colors.dark`)**
   - Confirm plum (`#7A2E5A`), hot pink (`#FF4D9D`), lilac (`#E9D5E2`), dark background (`#120F13`), dark card (`#1B161D`), and dark accent (`#E08FBD`) in both `src/config.ts` and `src/index.css`.
 - [ ] **Phone Numbers (`contact.phonePrimary`, `contact.phoneSecondary`)**
-  - Replace demo placeholders `+91 98234 56102` (Front Desk) and `+91 94225 81409` (Bridal Desk) with the salon's real phone numbers. Also update `index.html` JSON-LD `telephone`.
+  - Currently set to EditoLabs' demo number (`+91 878 857 2235`). Replace with the salon's real Front Desk and Bridal Desk phone numbers and update `index.html` JSON-LD `telephone`.
 - [ ] **WhatsApp Number (`contact.whatsappNumber`, `contact.whatsappDisplay`)**
-  - Currently routed to EditoLabs demo WhatsApp (`918788572235` / `+91 87885 72235`) so pre-filled demo inquiries work live. Replace `whatsappNumber` in international format without `+` or spaces (e.g., `91XXXXXXXXXX`) with the salon's real WhatsApp Business line before launch.
+  - Currently routed to EditoLabs demo WhatsApp (`918788572235` / `+91 878 857 2235`) with a pre-filled EditoLabs demo inquiry message. Replace `whatsappNumber` in international format without `+` or spaces (e.g., `91XXXXXXXXXX`) and update `whatsappDefaultMessage` for the salon's real WhatsApp Business line before launch.
 - [ ] **Email, Address & Google Maps Link (`contact.email`, `contact.addressLine1`, `contact.addressLine2`, `contact.mapUrl`)**
   - Replace with exact shop number, building/landmark, pin code in Kankavli, and exact Google Maps share/place URL. Also update `index.html` `PostalAddress` schema.
 - [ ] **Instagram (`contact.instagramHandle`, `contact.instagramUrl`)**

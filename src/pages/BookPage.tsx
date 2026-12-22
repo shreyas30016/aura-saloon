@@ -661,7 +661,7 @@ export function BookPage() {
                             maxLength={10}
                             required
                             autoComplete="tel-national"
-                            placeholder="9823456102"
+                            placeholder="8788572235"
                             value={phone}
                             onChange={(e) =>
                               setPhone(e.target.value.replace(/\D/g, '').slice(0, 10))

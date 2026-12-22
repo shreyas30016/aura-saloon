@@ -351,7 +351,9 @@ export function buildWhatsAppBookingUrl(params: {
   offerCode?: string
 }): string {
   const lines = [
-    `Hi ${SALON_CONFIG.shortName} Team! I'd like to confirm my appointment:`,
+    `Hello EditoLabs! We tried the ${SALON_CONFIG.brandName} demo booking flow and are interested in working with you for our website & booking system.`,
+    '',
+    `Demo Appointment Details:`,
     `• Service: ${params.serviceName}`,
     ...(params.stylistName ? [`• Stylist: ${params.stylistName}`] : []),
     `• Date: ${params.date}`,
