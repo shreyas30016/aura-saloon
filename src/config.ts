@@ -125,7 +125,7 @@ export const SALON_CONFIG = {
     whatsappNumber: '918788572235',
     whatsappDisplay: '+91 878 857 2235',
     whatsappDefaultMessage:
-      'Hello EditoLabs! We viewed the Aura Unisex Salon & Studio demo website and we are interested in working with you for our website & booking system.',
+      'Hello EditoLabs, we saw your website demo and we are interested in working with you.',
     email: 'hello@aurakankavli.in',
     addressLine1: 'Shop 4 & 5, Ground Floor, Konkan Arcade',
     addressLine2: 'Near ST Stand, Mumbai–Goa Highway, Kankavli, Maharashtra 416602',
